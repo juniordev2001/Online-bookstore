@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&display=swap');
+
+html { 
+  scroll-behavior: smooth; 
+}
+body {
+  font-family: "Cormorant SC", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 22px;
+  background:  #005e5e;
+  letter-spacing: 1px;
+}
+.product-card, .cart-items {
+  background-color: rgba(255, 255, 255, 0.45);
+  border: 2px solid #ccc;
+  height: 500px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.col-md-7 {
+  font-size: 22px !important;
+}
+
+.container {
+  max-width: 85%;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  #product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+  }
+
+  .product-card {
+    max-width: 130%;
+    width: 125%;
+    margin: 10px auto;
+  }
+
+  .add-to-cart {
+    height: 30px;
+        font-size: 13px;
+        white-space: nowrap;
+  }
+
+}
+
+
+.cart-icon .cart-count {
+  position: absolute;
+  top: 30px;
+  right: 26px;
+  background: white;
+  color: #005e5e;
+  border-radius: 50%;
+  padding: 3px 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.login {
+  height: 56px;
+  width: 94px;
+  font-size: 24px;
+  background: #005e5e;
+  border-radius: 20px;
+  color: white;
+} 
+
+.login:hover, .login:focus {
+  color: white;
+  box-shadow: 0 5px #000000;
+  transform: translateY(4px);
+  transition: 0.5s;
+  background: #005e5e99;
+}
+
+
+
+.search {
+  height: 35px;
+  width: 45px;
+  font-size: 16px;
+  background: #05ddcb;
+  border-radius: 20px;
+  color: white;
+}
+
+.search:hover, .search:focus {
+    color: white;
+  box-shadow: 0 5px #000000;
+  transform: translateX(-4px);
+  transition: 0.5s;
+  background: #10ac9f;
+} 
+
+.nav-link {
+  margin: 10px;
+  font-size: 24px !important;
+}
+
+.nav-link:hover {
+  box-shadow: 7px 2px 0px 0px rgb(0, 0, 0);
+  margin-right: 2px;
+  transition: 0.4s;
+  border-radius: 10px;
+}
+
+.rounded-top, .rounded-bottom {
+  border-radius: 40px;
+}
+
+.product-card:hover {
+  transition: 0.5s;
+  transform: scale(1.05);
+  box-shadow: 10px 5px 0px 0px rgb(0, 0, 0) !important;
+} 
+.navbar .dropdown-menu {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-color: #049f9f;
+
+}
+
+.navbar .dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+}
+
+.navbar a {
+  font-size: 20px;
+}
+a.text-light:focus, a.text-light:hover {
+    color: white !important;
+    background: #03efef;
+    transition: 0.5s;
+}
+
+.text-dark {
+  color: black !important
+}
+h1, h2,h3 {
+  font-weight: bold;
+}
+
+
+.cart-icon a:hover {
+  text-decoration: none;
+}
+
+.fw-bolder {
+  font-weight: bolder;
+}
+.card-img, .card-img, .card-img-top {
+  height: 300px;
+}
+
+.card-text {
+  text-align: center;
+}
+
+.fa-shopping-basket {
+  font-size: 36px !important;
+  color: #005e5e;
+}
+
+/* .fa-shopping-basket:before {
+  display: none !important;
+} */
+
+.fa-house {
+  color: #005e5e;
+}
+
+hr {
+  max-width: 20% !important;
+  border: solid #0bffe8 !important;
+}
+
+h2{
+  letter-spacing: 6px !important;
+}
+@media (max-width: 768px) {
+    header {
+        padding: 10px 15px;
+    }
+    header .logo img {
+        width: 120px;
+    }
+    header nav {
+        flex-direction: row; /* хоризонтално подредени линкове и бутон */
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+    header nav a {
+        font-size: 14px;
+    }
+    header .login-btn {
+        display: inline-block;
+        margin: 0;
+    }
+
+    .card-text {
+      font-size: 60px;
+    }
+
+    .product-card {
+        margin: 10px 0;
+        height: auto; /* позволява автоматична височина за мобилни */
+    }
+    .card-img, .card-img-top {
+        height: 200px;
+    }
+
+    #checkoutForm {
+        padding: 10px;
+    }
+    #checkoutBtn {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    h1.display-3 {
+        font-size: 28px;
+    }
+    h3 {
+        font-size: 18px;
+    }
+    
+    .admin-btn {
+    display: none !important;
+  }
+
+
+    .admin-btn{
+      display: none !important;
+    }
+
+    .btn-outline-secondary, .btn-danger {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+
+    #product-list .col-md-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header .logo img {
+        width: 100px;
+    }
+    header nav a {
+        font-size: 12px;
+    }
+    h1.display-3 {
+        font-size: 24px;
+    }
+    h3 {
+        font-size: 16px;
+    }
+    .admin-btn {
+    display: none !important;
+  }
+
+    .btn {
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+    #checkoutBtn {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+
+  /* Хедър */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    flex-wrap: wrap;
+  }
+
+  header .logo img {
+    width: 120px;
+  }
+
+  .admin-btn {
+    display: none !important;
+  }
+
+  header nav {
+    display: flex;
+    flex-direction: row;   /* хоризонтално */
+    flex-wrap: wrap;       /* ако няма място, прехвърля долу */
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+  }
+
+  header nav a {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  /* Кошница */
+  .cart-icon {
+    position: relative;
+    display: inline-block;
+  }
+  .cart-icon .cart-count {
+    position: absolute;
+    top: -6px;
+    right: -16px;
+    background: white;
+    color: #005e5e;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+   .login {
+    font-size: 24px !important;
+  }
+  
+   .search {
+    font-size: 24px !important;
+    padding: 0 !important;
+  }
+
+  .login:hover {
+    color: white;
+    transform: translateY(4px);
+    transition: 0.5s;
+  }
+
+  .product-card {
+    height: auto;
+    padding: 10px;
+    margin-bottom: 50px;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .product-card h5,
+  .product-card .price {
+    font-size: 40px;
+    text-align: center;
+    word-wrap: break-word;
+  }
+
+  .btn {
+    font-size: 40px;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  header .logo img {
+    width: 100px;
+  }
+
+  header nav a {
+    font-size: 12px;
+  }
+
+  .product-card h5,
+  .product-card .price {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}
+
